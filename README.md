@@ -1,0 +1,10 @@
+# practice
+
+这是我的第一个 Git 练习仓库。
+
+## 四步口诀
+
+1. 建仓库：在 GitHub 网页点 New repository
+2. 拷到本地：git clone 地址
+3. 改完存档：git add . 然后 git commit -m "说明"
+4. 推回云端：git push
